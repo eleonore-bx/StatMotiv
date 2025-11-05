@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>StatMotiv - Saisie des notes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Ajouter une note</h1>
+      <form id="noteForm">
+        <div class="form-group">
+          <label for="matiere">Matière :</label>
+          <input type="text" id="matiere" required />
+        </div>
+        <div class="form-group">
+          <label for="note">Note :</label>
+          <input type="number" id="note" min="0" max="20" required />
+        </div>
+        <div class="form-group">
+          <label for="coefficient">Coefficient :</label>
+          <input type="number" id="coefficient" min="1" required />
+        </div>
+        <button type="submit" class="button">Ajouter</button>
+      </form>
+      <a href="dashboard.html" class="button">Voir le tableau de bord</a>
+    </div>
+  </body>
+</html>
